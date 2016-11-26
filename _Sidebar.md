@@ -1,0 +1,1 @@
+(https://github.com/hayeswise/iitc-addremovemarker/raw/master/doc/addRemoveMarker-controls.png)
