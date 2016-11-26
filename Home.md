@@ -3,10 +3,8 @@ Add Marker and Remove Marker is a plugin for the [Ingress Intel Total Conversion
 # Toolbox Controls
 Access the Add Marker and Remove Marker controls from the IITC sidebar toolbox. ![POI Marker controls](https://github.com/hayeswise/iitc-addremovemarker/raw/master/doc/addRemoveMarker-controls.png)
 
-## Add Marker
-To make it easier for you to add a marker/map-pin to any portal, use the Add Marker control in the toolbox.  Click on the portal so that it's details are displayed in the IITC side bar and then click on the Add Marker icon or text.  The portal will also be added to the Ingress Planner _Planning _and _Portals_ tabs.
+# User Guide
+Hopefully, you'll find this tool easy to use and self-explanatory. If you are so inclined, read the [User Guide](https://github.com/hayeswise/iitc-addremovemarker/wiki/User-Guide). 
 
-If the portal is already marked, a new marker will not be added.
-
-## Remove Marker
-To make it easier for you to remove a markers/map-pin, use the Remove Marker control in the toolbox. Click on the portal so that it's details are displayed in the IITC side bar and then click on the Remove Marker icon or text. The portal will also be removed from the Ingress Planner _Planning _and _Portals_ tabs.
+# APIs
+The source code is relatively short (approximately 200 lines) and you might find some useful functions to reuse for your own IITC plugin project.
